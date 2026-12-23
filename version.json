@@ -1,0 +1,7 @@
+{
+  "versionCode": 4,
+  "versionName": "1.2",
+  "apk": "https://raw.githubusercontent.com/DavidQ-glitch/antivirusqa-releases/main/AntivirusQA-1.2.apk",
+  "sha256": "55b60ea7a3ae18af03b362652284557ef1974763f62c81f9fe16a0dbadddb391",
+  "notes": "Actualización online desde la app, clave de abuse.ch guardada en el celular y menos falsos positivos en apps de Samsung y Google."
+}
