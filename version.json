@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3",
-  "apk": "https://raw.githubusercontent.com/DavidQ-glitch/antivirusqa-releases/main/AntivirusQA-1.3.apk",
-  "sha256": "1b0f2ea604027bf7a42937d33e6e632d21188029574cf4d6b48bd93c520a5c7e",
-  "notes": "7 temas, letra más chica, barra de progreso real, saludo con tu nombre, verificador de enlaces, detector de WhatsApp falsos, clave cifrada y términos y condiciones."
+  "versionCode": 6,
+  "versionName": "1.4",
+  "apk": "https://raw.githubusercontent.com/DavidQ-glitch/antivirusqa-releases/main/AntivirusQA-1.4.apk",
+  "sha256": "6124275090a68b372e702bdf5782c44515ea31580ed972ad84cf413471150d51",
+  "notes": "Inicio rediseñado (escudo central, accesos directos, logo más grande) y opción de ignorar apps propias de confianza."
 }
