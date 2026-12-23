@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2",
-  "apk": "https://raw.githubusercontent.com/DavidQ-glitch/antivirusqa-releases/main/AntivirusQA-1.2.apk",
-  "sha256": "55b60ea7a3ae18af03b362652284557ef1974763f62c81f9fe16a0dbadddb391",
-  "notes": "Actualización online desde la app, clave de abuse.ch guardada en el celular y menos falsos positivos en apps de Samsung y Google."
+  "versionCode": 5,
+  "versionName": "1.3",
+  "apk": "https://raw.githubusercontent.com/DavidQ-glitch/antivirusqa-releases/main/AntivirusQA-1.3.apk",
+  "sha256": "1b0f2ea604027bf7a42937d33e6e632d21188029574cf4d6b48bd93c520a5c7e",
+  "notes": "7 temas, letra más chica, barra de progreso real, saludo con tu nombre, verificador de enlaces, detector de WhatsApp falsos, clave cifrada y términos y condiciones."
 }
